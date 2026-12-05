@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-04T03:14:49.855925Z",
+  "generated_at_utc": "2026-12-05T10:46:32.160288Z",
   "bucket_count": 64,
   "completed_spacetrack_months": [
     "2026-09",
@@ -8,7 +8,7 @@
     "2026-11"
   ],
   "target_count": 742,
-  "record_count": 218215,
+  "record_count": 218216,
   "skipped_record_count": 1,
   "targets": {
     "COSPAR:2019-042A": {
@@ -20742,12 +20742,12 @@
       "name": "DRO-A",
       "norad_cat_id": "59228",
       "cospar_id": "2024-048A",
-      "count": 706,
+      "count": 707,
       "earliest_epoch_utc": "2024-07-31T23:58:50.816064Z",
-      "latest_epoch_utc": "2026-11-14T00:26:32.352000",
+      "latest_epoch_utc": "2026-11-30T10:07:20.202240",
       "source_counts": {
         "bill_gray": 700,
-        "spacetrack": 6
+        "spacetrack": 7
       },
       "chunks": [
         {
@@ -20784,7 +20784,7 @@
           "path": "chunks/spacetrack/2026-11/bucket-58.json.gz",
           "source": "spacetrack",
           "period": "2026-11",
-          "count": 2
+          "count": 3
         }
       ]
     },
