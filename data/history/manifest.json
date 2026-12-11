@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at_utc": "2026-12-10T16:54:54.027569Z",
+  "updated_at_utc": "2026-12-11T18:15:37.023262Z",
   "shards": [
     {
       "path": "shards/2026/10/history-20261013T130858Z-5a4698a799.jsonl.gz",
@@ -821,6 +821,19 @@
       "sha256": "a02b689395458a43e4a6bccedb62c2969f9734b437a9b24fe2dda2febce3e963",
       "uncompressed_bytes": 957542,
       "compressed_bytes": 132627
+    },
+    {
+      "path": "shards/2026/12/history-20261211T181537Z-0c13a1e6d3.jsonl.gz",
+      "created_at_utc": "2026-12-11T18:15:37.023262Z",
+      "record_count": 649,
+      "source_counts": {
+        "spacetrack": 649
+      },
+      "min_epoch_utc": "2026-12-10T01:05:40.749792",
+      "max_epoch_utc": "2026-12-11T17:17:20.656608",
+      "sha256": "0c13a1e6d3108fd079441f2debb12be04ae01f5a0c0b719d4e9cc14e0d7fa8a2",
+      "uncompressed_bytes": 955702,
+      "compressed_bytes": 132187
     }
   ]
 }
