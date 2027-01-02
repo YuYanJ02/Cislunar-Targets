@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2027-01-01T11:45:05.612246Z",
+  "generated_at_utc": "2027-01-02T09:13:02.683820Z",
   "bucket_count": 64,
   "completed_spacetrack_months": [
     "2026-09",
@@ -9,7 +9,7 @@
     "2026-12"
   ],
   "target_count": 743,
-  "record_count": 292048,
+  "record_count": 292050,
   "skipped_record_count": 1,
   "targets": {
     "COSPAR:2019-042A": {
@@ -24112,11 +24112,11 @@
       "name": "SYRACUSE 4B",
       "norad_cat_id": "57214",
       "cospar_id": "2023-093B",
-      "count": 198,
+      "count": 199,
       "earliest_epoch_utc": "2026-09-01T01:44:45.505824",
-      "latest_epoch_utc": "2026-12-31T17:45:05.779872",
+      "latest_epoch_utc": "2026-12-31T17:45:05.780736",
       "source_counts": {
-        "spacetrack": 198
+        "spacetrack": 199
       },
       "chunks": [
         {
@@ -24141,7 +24141,7 @@
           "path": "chunks/spacetrack/2026-12/bucket-00.json.gz",
           "source": "spacetrack",
           "period": "2026-12",
-          "count": 60
+          "count": 61
         }
       ]
     },
@@ -26801,12 +26801,12 @@
       "name": "SMILE",
       "norad_cat_id": "69123",
       "cospar_id": "2026-109A",
-      "count": 324,
+      "count": 325,
       "earliest_epoch_utc": "2026-06-22T11:58:50.816064Z",
       "latest_epoch_utc": "2026-12-31T11:58:50.816064Z",
       "source_counts": {
         "bill_gray": 193,
-        "spacetrack": 131
+        "spacetrack": 132
       },
       "chunks": [
         {
@@ -26837,7 +26837,7 @@
           "path": "chunks/spacetrack/2026-12/bucket-58.json.gz",
           "source": "spacetrack",
           "period": "2026-12",
-          "count": 30
+          "count": 31
         }
       ]
     },
